@@ -1,0 +1,11 @@
+# Tuning
+* Check the CPU frequency scaling: `cat /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor | sort -u`. It should say "performance" not "ondemand" or "schedutil".
+* Switch the CPU Governor to the "performance" mode: `echo performance | sudo tee /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor`
+
+# Stress Testing
+* Use [stress-ng](https://wiki.ubuntu.com/Kernel/Reference/stress-ng)
+
+# CLI
+* CPU info: `cat /proc/cpuinfo`
+* Current frequency per core: `cat /sys/devices/system/cpu/cpu*/cpufreq/scaling_cur_freq`
+* Monitor the cores frequency: `watch -n 1 "grep 'cpu MHz' /proc/cpuinfo"`
