@@ -1,1 +1,6 @@
-Welcome to the public wiki!
+# [Linux](linux)
+# [Rust](rust)
+# [VSCode](vscode)
+# [Git](git)
+# [Misc](misc)
+
