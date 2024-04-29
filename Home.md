@@ -1,6 +1,6 @@
 # [Linux](linux)
 # [Rust](rust)
 # [VSCode](vscode)
-# [Git](git)
+# [Git](git-reference)
 # [Misc](misc)
 
