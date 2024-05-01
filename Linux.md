@@ -60,7 +60,7 @@
 * Extract: 
   * bz2 archive: `tar -xjf archive.tar.bz2`
   * gz archive: `tar -xvf archive.tar.gz`
-  * zst archive: `tar -I zstd -xvf archive.tar.zst`
+  * zst archive: `tar --use-compress-program=unzstd -xvf archive.tar.zst`
 * Install application from the `.deb` archive: `sudo dpkg -i your-package-name.deb`
 
 # Symbolic Links
