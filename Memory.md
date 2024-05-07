@@ -20,5 +20,6 @@
 * Use [stress-ng](https://wiki.ubuntu.com/Kernel/Reference/stress-ng)
 
 # CLI
-* Free memory: `free -mt` or `cat /proc/meminfo | grep MemFree`
+* Free memory: `free -th` or `cat /proc/meminfo | grep MemFree`
+  * refresh every second: `free -th -s 1`
 * Top 10 processes that use most memory: `ps aux --sort=-%mem | head -10`
