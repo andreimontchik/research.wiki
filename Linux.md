@@ -29,8 +29,7 @@
   * from current directory: `find . -name "docker-compose*"`
   * from the root: `find / -name "docker-compose*"`
 * Find the program location: `which python3` or `type -a python3` or `command -v python3`
-* Recursive search in current directory: `grep -r "engine-migrations" .`
-* Show just the file name containing the search string: `grep -i -l setmarket *`
+* Recursive search in files starting from current directory: `find . -name "*.ts" -exec grep -H "extends Assignable" {} +`
 
 # Users and groups
 * Groups configuration location: `/etc/group`
