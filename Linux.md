@@ -38,6 +38,7 @@
 * Add user to a group: `sudo usermod -a -G docker andrei`
 * Add user to the sudoers file, use the `sudo visudo` editor.
 * Change owner recursively: `sudo chown -R newuser:newgroup /mnt/data`
+* Show currently connected users: `who`
 
 # SSH
 * Install openssh-server to allow SSH access, if it is not yet installed:
