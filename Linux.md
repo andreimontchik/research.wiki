@@ -9,6 +9,8 @@
 * All processes info: `ps -ef` or `ps aux`
 * Specific process info: `ps -p <pid> -o pid,vsz=MEMORY -o user,group=GROUP -o comm,args=ARGS`
 * Show the kernel message buffer since the latest reboot: `dmesg -T`
+* Monitor system activity real-time: `joiurnalctl -f`
+  * Monitor kernel messages: `joiurnalctl -fk`
 
 ## [systemctl](https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-systemd-services-and-units)
 * Configuration location: `/etc/systemd/system/`
