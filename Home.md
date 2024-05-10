@@ -2,5 +2,5 @@
 # [Rust](rust)
 # [VSCode](vscode)
 # [Git](git)
-# [Misc](miscelaneous)
+# [Programming Concepts](Programming-Concepts)
 
