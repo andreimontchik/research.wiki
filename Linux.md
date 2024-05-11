@@ -49,7 +49,7 @@
   1. `sudo apt-get install openssh-server`
   1. Start the server `sudo service ssh start` or `sudo systemctl start ssh`
 * Create the new user, add it to the sudoers group and re-login.
-* Generate SSH key for the new user on the client machine.
+* Generate SSH key for the new user on the client machine: `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
 * Configure SSH key based authentication: run `ssh-copy-id username@server_ip` on the client machine.
 * Disable password authentication on the server.
 * Restrict user access to specific users or groups.
