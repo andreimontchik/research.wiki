@@ -1,6 +1,8 @@
 # Install
   1. Create the source directory.
   1. `sudo apt install git`
+
+# Configure
   1. Update the Git configuration:
      ```
      git config --global user.email "andrei@montchik.net";
@@ -8,16 +10,11 @@
      git config --global pull.rebase false;
      ```
   1. Confirm that the config change was applied: `git config --list`
-  1. Clone repo in by using the SSH path
-  1. request to add your Git account as collabrator to GitHub repo
 
 # Clone the repo
   1. Use SSH to clone GIT repos
   1. Check SSH access: ssh -vT git@github.com
-
-# Configuration:
-  * `git config --global user.name "Your Name"`
-  * `git config --global user.email youremail@example.com`
+  1. request to add your Git account as collabrator to GitHub repo
   
 # Branch
   * Show: `remote branches: git branch -r`
