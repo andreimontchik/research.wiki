@@ -11,7 +11,7 @@
      ```
   1. Confirm that the config change was applied: `git config --list`
 
-# Clone the repo
+# Clone
   1. Use SSH to clone GIT repos
   1. Check SSH access: ssh -vT git@github.com
   1. request to add your Git account as collabrator to GitHub repo
@@ -60,16 +60,12 @@
   * Show all files in the commit: `git show --pretty="" --name-only <commit id>`
   * Show Commits containing the search line: `git log -S LegacyMessageHandler`
 
-# Signing Commits
-    Configure: https://gemini-spaceship.atlassian.net/wiki/spaces/DEV/pages/858859/Developer+Setup#DeveloperSetup-commit-signingGitCommitSigningConfiguration
-    Troubleshoot: https://gemini-spaceship.atlassian.net/wiki/spaces/DEV/pages/2323644429/Commit+signing+troubleshooting
-    
-    Restart SSH Agent: killall ssh-agent; eval `ssh-agent -s`; /usr/bin/ssh-add -s /usr/local/lib/opensc-pkcs11.so
-    Disable GPG signing: git config --global commit.gpgsign false
-
-    Make sure that the signing is enabled: 
-      git config --global commit.gpgsign
-      should return `true`
+## Signing Commits
+   * Configure: https://gemini-spaceship.atlassian.net/wiki/spaces/DEV/pages/858859/Developer+Setup#DeveloperSetup-commit-signingGitCommitSigningConfiguration
+  * Troubleshoot: https://gemini-spaceship.atlassian.net/wiki/spaces/DEV/pages/2323644429/Commit+signing+troubleshooting    
+  * Restart SSH Agent: killall ssh-agent; eval `ssh-agent -s`; /usr/bin/ssh-add -s /usr/local/lib/opensc-pkcs11.so
+  * Disable GPG signing: git config --global commit.gpgsign false
+  * Make sure that the signing is enabled: `git config --global commit.gpgsign` should return `true`
 
 # Merge
   Merge from the remote branch:
