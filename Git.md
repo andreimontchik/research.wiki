@@ -1,9 +1,12 @@
 # Install
-  1. Create the git directory.
+  1. Create the source directory.
   1. `sudo apt install git`
-  1. `git config --global user.email "andrei@montchik.net"`
-  1. `git config --global user.name "Andrei Montchik"`
-  1. `git config --global pull.rebase false`
+  1. Update the Git configuration:
+     ```
+     git config --global user.email "andrei@montchik.net";
+     git config --global user.name "Andrei Montchik";
+     git config --global pull.rebase false;
+     ```
   1. clone repo in by using the SSH path
   1. request to add your Git account as collabrator to GitHub repo
 
