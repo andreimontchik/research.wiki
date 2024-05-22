@@ -16,7 +16,7 @@
   * Install nightly version: `rustup toolchain install nightly`
 * Setup the default toolchain version: `rustup default <version>`
 * Confirm the toolchain version: `rustup --version`
-* Review installed and active versions f Rust and toolchains: `rustup show`
+* Review installed and active toochains: `rustup show`
 
 ## Review installed Cargo bins 
 * `cargo install --list`
