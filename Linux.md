@@ -35,9 +35,11 @@
 * Search with regular expression: `grep -iE "cpu|disk| *`
 
 # Users and groups
-* Groups configuration location: `/etc/group`
+* The users/groups configuration file: `/etc/group`
+* List of users: `sudo cat /etc/group`
 * List of groups: `groups`
 * Users in a group: `grep docker /etc/group`
+* Create new user: `sudo adduser sol`
 * Add user to a group: `sudo usermod -a -G docker andrei`
 * Add user to the sudoers file, use the `sudo visudo` editor.
 * Change owner recursively: `sudo chown -R newuser:newgroup /mnt/data`
