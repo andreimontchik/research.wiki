@@ -7,7 +7,8 @@
      git config --global user.name "Andrei Montchik";
      git config --global pull.rebase false;
      ```
-  1. clone repo in by using the SSH path
+  1. Confirm that the config change was applied: `git config --list`
+  1. Clone repo in by using the SSH path
   1. request to add your Git account as collabrator to GitHub repo
 
 # Clone the repo
