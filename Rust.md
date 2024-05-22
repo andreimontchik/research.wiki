@@ -8,7 +8,7 @@
 # How To
 
 ## [Install](https://www.rust-lang.org/tools/install) 
-* Install Rust: `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh`
+* Install the Rust toolchain installer __Rustup__: `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh`
 * Show the current Rust version: `rustc --version`
 * Install the toolchain:
   * Stable version: `rustup toolchain install stable`
