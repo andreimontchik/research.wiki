@@ -31,10 +31,11 @@
 ## Create Mount
 * Review mounted and unmounted partitions: `lsblk -a`
 * Create mount:
-  1. Create directory for mount: `sudo mkdir /mnt/data`
+  1. Create the new mount directory: `sudo mkdir /mnt/ledger`
+  1. Update the mount directory ownership: `sudo chown sol:sol /mnt/ledger`
   1. Check available partitions: `sudo fdisk -l`.
-  1. Mount available partition: `sudo mount /dev/sda1 /mnt/data`
-  1. Add new mount to `/etc/fstab`: `/dev/sda1  /mnt/data  ext4  defaults  0  2`
+  1. Mount available partition: `sudo mount /dev/nvme0n1p1 /mnt/ledger`
+  1. Add new mount to `/etc/fstab`: `/dev/nvme0n1p1  /mnt/ledger  ext4  defaults  0  2`
   1. Run mounts `sudo mount -a` or restart the server.
 
 ## Check the disk speed
