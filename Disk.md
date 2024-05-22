@@ -35,7 +35,7 @@
   1. Update the mount directory ownership: `sudo chown sol:sol /mnt/ledger`
   1. Check available partitions: `sudo fdisk -l`.
   1. Mount available partition: `sudo mount /dev/nvme0n1p1 /mnt/ledger`
-  1. Add new mount to `/etc/fstab`: `/dev/nvme0n1p1  /mnt/ledger  ext4  defaults  0  2`
+  1. Add new mount to `/etc/fstab`: `/dev/nvme0n1p1 /mnt/ledger ext4 defaults 0 2`
   1. Run mounts `sudo mount -a` or restart the server.
 
 ## Check the disk speed
