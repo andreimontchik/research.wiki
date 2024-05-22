@@ -29,9 +29,9 @@
 1. Use `sudo lsblk -f` to confirm that the newly created partition is formatted. It should show FSTYPE for it.
 
 ## Create Mount
-* Review mounted partitions: `sudo df -h` 
+* Review mounted and unmounted partitions: `lsblk -a`
 * Create mount:
-  1. Create directory for mount: `sudo mkdir /mnt/data`.
+  1. Create directory for mount: `sudo mkdir /mnt/data`
   1. Check available partitions: `sudo fdisk -l`.
   1. Mount available partition: `sudo mount /dev/sda1 /mnt/data`
   1. Add new mount to `/etc/fstab`: `/dev/sda1  /mnt/data  ext4  defaults  0  2`
