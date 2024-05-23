@@ -79,4 +79,7 @@
 
 # Other
 * Generate UNIX Timestamp: `date +%s`
+* Change time zone:
+  1. Check the current timezone: `timedatectl`
+  1. Set timezone to UTC: `sudo timedatectl set-timezone UTC`
 * Rotate logs: `logrotate /etc/logrotate.hourly.d/containers`
