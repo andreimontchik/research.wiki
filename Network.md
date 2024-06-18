@@ -19,7 +19,10 @@ Collection of networking tools.
 * List of network interfaces: `netstat -i`
 * Review routing table: `netstat -nr`
 * Review multicast groups: `netstat -g`
-* Find out which apps are using the specific port: `sudo netstat -tuanp | grep 8003`or `ss -tuanp | grep 8003` or `lsof -i -P -n | grep LISTEN`
+* Find out which apps are using the specific port: 
+  * `sudo netstat -tuanp | grep 8003`
+  * `ss -tuanp | grep 8003` 
+  * `lsof -i -P -n | grep LISTEN`
 
 ### [netcat](https://phoenixnap.com/kb/nc-command)
 Sends and receives data between two computers/netwioks via TCP or UDP.
