@@ -1,6 +1,13 @@
 # Docs
 * The onload user guide: http://www.smallake.kr/wp-content/uploads/2015/12/SF-104474-CD-20_Onload_User_Guide.pdf
 
+# Firewall
+* Check all installed firewall related packages: `dpkg -l | grep firewall`
+* Check the ufw status: `sudo ufw status`
+* Configure ufw: 
+  1. Confirm the SSH port: 
+     1. Run the `sudo netstat -tulna` command and locate the line about tcp connection between the Host and Workstation IPs, it would like like this: `tcp        0      0 162.250.126.142:22      76.16.6.193:37418       ESTABLISHED`. The Hosts port is an SSH port, usually it is 22.
+
 # Util
 ## iftop
 The console app to visualize network bandwidth. [Documentation](https://www.linuxjournal.com/content/sysadmins-toolbox-iftop)
