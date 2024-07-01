@@ -1,6 +1,6 @@
 # Tuning
-* Check the CPU frequency scaling: `cat /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor | sort -u`. It should say "performance" not "ondemand" or "schedutil".
-* Switch the CPU Governor to the "performance" mode: `echo performance | sudo tee /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor`
+* Check the CPU frequency scaling: `cat /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor | sort -u`. 
+* Switch the CPU Governor to the "performance" mode for all CPUs: `echo performance | sudo tee /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor`
 
 # Stress Testing
 * Use [stress-ng](https://wiki.ubuntu.com/Kernel/Reference/stress-ng)
