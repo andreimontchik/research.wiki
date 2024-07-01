@@ -5,6 +5,10 @@
   1. resize: `sudo fallocate -l 32G /swap.img`
   1. mark the file as swap: `sudo mkswap /swap.img`
   1. enable swap file: `sudo swapon /swap.img`
+# Disable:
+  1. Identify the swap file `sudo swapon --show`.
+  1. Disable swapping until the next reboot: `sudo swapoff <SWAP_FILE>`.
+  1. Comment out the swap configuration line in `/etc/fstab` to permanently disable swapping.
 
 ## Memory mapped files limit
 * Check the current limit: `sysctl vm.max_map_count`
