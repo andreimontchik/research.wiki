@@ -10,13 +10,13 @@
 ## [Install](https://www.rust-lang.org/tools/install) 
 * Install the Rust toolchain installer __Rustup__: `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh`
 * Show the current Rust version: `rustc --version`
-* Install the toolchain:
+* Review the installed toochains: `rustup show`
+* Install different toolchains:
   * Stable version: `rustup toolchain install stable`
   * Specific version: `rustup toolchain install <version>`
-  * Install nightly version: `rustup toolchain install nightly`
+  * Nightly version: `rustup toolchain install nightly`
 * Setup the default toolchain version: `rustup default <version>`
 * Confirm the toolchain version: `rustup --version`
-* Review installed and active toochains: `rustup show`
 
 ## Review installed Cargo bins 
 * `cargo install --list`
