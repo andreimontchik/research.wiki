@@ -65,7 +65,7 @@ sysctl net.core.rmem_max; \
 sysctl net.core.wmem_default; \
 sysctl net.core.wmem_max;
 ```
-* Update:
+* Update until the next reboot:
 ```
 sudo sysctl -w net.core.rmem_default=134217728 \
 sudo sysctl -w net.core.rmem_max=134217728; \
@@ -73,6 +73,14 @@ sudo sysctl -w net.core.wmem_default=134217728; \
 sudo sysctl -w net.core.wmem_max=134217728;
 ```
 * Reload the sysctl service to pick up the change: `sudo sysctl -p`
+* To update permanently add the following to `/etc/sysctl.conf`:
+```
+net.core.rmem_default = 134217728
+net.core.rmem_max = 134217728
+net.core.wmem_default = 134217728
+net.core.wmem_max = 134217728
+```
+
 ## [Increase number of allowed open file descriptors](Disk#increase-number-of-allowed-open-file-descriptors)
 
 # CLI
