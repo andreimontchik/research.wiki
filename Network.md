@@ -9,6 +9,9 @@
      1. Run the `sudo netstat -tulna` command and locate the line about tcp connection between the Host and Workstation IPs, something like this: `tcp        0      0 162.250.126.142:22      76.16.6.193:37418       ESTABLISHED`. The Hosts port is an SSH port, usually it is 22.
   1. Add the default SSH rule to `ufw`: `sudo ufw allow ssh`. 
   1. Confirm that the rule is added to `/etc/ufw/user.rules` and `/etc/ufw/user6.rules`.
+  1. Enable `ufw`. Note, that if SSH access is misconfigured, the SSH connectivity will be lost!: `sudo ufw enable`.
+  1. Confirm that `ufw` is enables: `sudo ufw status`.
+  1. Check the `/var/log/ufw.log` `ufw` log for errors.
 
 # Util
 ## iftop
