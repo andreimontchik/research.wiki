@@ -26,7 +26,7 @@
 1. Type w to write the changes to disk.
 1. Confirm that the new partition was created: `lsblk -a`.
 1. Format new partition: `sudo mkfs -t ext4 /dev/nvme1n1p1`.
-1. Use `sudo lsblk -f` to confirm that the newly created partition is formatted. It should show FSTYPE for it.
+1. Use `sudo lsblk -f` to confirm that the newly created partition is formatted. It should show the `ext4` FSTYPE for it.
 
 ## Create Mount
 * Create mount:
