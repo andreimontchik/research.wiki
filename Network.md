@@ -3,10 +3,11 @@
 
 # Firewall
 * Check all installed firewall related packages: `dpkg -l | grep firewall`
-* Check the ufw status: `sudo ufw status`
-* Configure ufw: 
+* Check the `ufw` status: `sudo ufw status`
+* Configure `ufw`: 
   1. Confirm the SSH port: 
-     1. Run the `sudo netstat -tulna` command and locate the line about tcp connection between the Host and Workstation IPs, it would like like this: `tcp        0      0 162.250.126.142:22      76.16.6.193:37418       ESTABLISHED`. The Hosts port is an SSH port, usually it is 22.
+     1. Run the `sudo netstat -tulna` command and locate the line about tcp connection between the Host and Workstation IPs, something like this: `tcp        0      0 162.250.126.142:22      76.16.6.193:37418       ESTABLISHED`. The Hosts port is an SSH port, usually it is 22.
+  1. Allow SSH traffic in `ufw`: 
 
 # Util
 ## iftop
