@@ -12,7 +12,7 @@
   1. Confirm that the config change was applied: `git config --list`
 
 # Clone
-  1. Add the SSH pubkey to GitHub account: https://github.com/settings/keys
+  1. [Add the SSH pubkey](Linux#ssh) to GitHub account: https://github.com/settings/keys
   1. Check SSH access: ssh -vT git@github.com
   1. request to add your Git account as collabrator to GitHub repo
   1. Use SSH to clone GIT repos
