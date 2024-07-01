@@ -41,8 +41,8 @@
 * Users in a group: `grep docker /etc/group`
 * Create new user: `sudo adduser sol`
 * Add user to a group: `sudo usermod -aG docker andrei`
-  * Add user to the sudoers  group:`sudo usermod -aG sudo sol`
-  * Confirm that the user was added to a group: `groups sol`
+  * Add user to the sudoers  group:`sudo usermod -aG sudo andrei`
+  * Confirm that the user was added to a group: `groups andrei`
 * Swith to root: `su -`
 * Change owner recursively: `sudo chown -R newuser:newgroup /mnt/data`
 * Show currently connected users: `who`
