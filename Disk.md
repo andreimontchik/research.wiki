@@ -19,7 +19,7 @@
 1. Identify the disk: `sudo fdisk -l`.
 1. Run gdisk for the selected disk: `sudo gdisk /dev/nvme1n1`.
 1. Select `n` to create new partition.
-1. Type the partition number, 1 for the first partition on new disk.
+1. Accept the default partition number.
 1. Accept the default starting and ending sectors.
 1. Accept the default partition type.
 1. After the partition is created, type p to review it.
