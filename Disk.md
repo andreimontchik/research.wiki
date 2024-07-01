@@ -29,11 +29,10 @@
 1. Use `sudo lsblk -f` to confirm that the newly created partition is formatted. It should show FSTYPE for it.
 
 ## Create Mount
-* Review mounted and unmounted partitions: `lsblk -a`
 * Create mount:
   1. Create the new mount directory: `sudo mkdir /mnt/ledger`
   1. Update the mount directory ownership: `sudo chown sol:sol /mnt/ledger`
-  1. Check available partitions: `sudo fdisk -l`.
+  1. Check available partitions: `lsblk -a`.
   1. Mount available partition: `sudo mount /dev/nvme0n1p1 /mnt/ledger`
   1. Add new mount to `/etc/fstab`: `/dev/nvme0n1p1 /mnt/ledger ext4 defaults 0 2`
   1. Run mounts `sudo mount -a` or restart the server.
