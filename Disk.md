@@ -6,7 +6,7 @@
 ## iostat - disk utilization monitor for specific disks
 1. Install: `sudo apt install sysstat`
 1. Identify disk of interest: `sudo lsblk`
-1. Run: `iostat -dzx 1`    
+1. Run: `iostat -dzm 1`    
 
 ## nvme - disk health check utility
 1. Install: `sudo apt install nvme-cli`
