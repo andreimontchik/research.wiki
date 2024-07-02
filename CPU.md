@@ -10,5 +10,5 @@
 * Current frequency per core: `cat /sys/devices/system/cpu/cpu*/cpufreq/scaling_cur_freq`
 * Monitor the cores frequency: `watch -n 1 "grep 'cpu MHz' /proc/cpuinfo"`
 * CPU information
-1. `sudo apt install cpufrequtils` 
-1. `cpufreq-info -c 27`
+  1. `sudo apt install cpufrequtils` 
+  1. `cpufreq-info -c 27`
