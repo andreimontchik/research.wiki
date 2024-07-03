@@ -13,6 +13,30 @@
   1. Confirm that `ufw` is enables: `sudo ufw status`.
   1. Check the `/var/log/ufw.log` `ufw` log for errors.
 
+# Fail2Ban
+1. Install: `sudo apt install fail2ban`
+1. Create the config file. Use `/etc/fail2ban/jail.conf` as reference 
+   1. `sudo touch /etc/fail2ban/jail.local`
+   1. Add the following to configuration to `jail.local`to evaluate SSH connections:
+    ```
+    [DEFAULT]
+    ignoreip = 127.0.0.1/8 ::1 <WORKSTATION_IP>
+    bantime  = 10m
+    findtime  = 10m
+    maxretry = 10
+    banaction = ufw
+    banaction_allports = ufw
+
+    [sshd]
+    enabled = true
+    port    = ssh
+    logpath = %(sshd_log)s
+    backend = %(sshd_backend)s
+      ```
+    1. Start the fail2ban service: `sudo systemctl start fail2ban`
+    1. Enable fail2ban: `sudo systemctl enable fail2ban`
+    1. Check `/var/log/fail2ban.log` for errors.
+
 # Util
 ## iftop
 The console app to visualize network bandwidth. [Documentation](https://www.linuxjournal.com/content/sysadmins-toolbox-iftop)
