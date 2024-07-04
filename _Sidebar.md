@@ -1,4 +1,4 @@
-# [Home](https://github.com/andreimontchik/public/wiki)
+# [Home](home)
 # [Linux](linux)
   * [CPU](cpu)
   * [Memory](memory)
