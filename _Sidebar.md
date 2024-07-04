@@ -1,2 +1,6 @@
 # [Home](https://github.com/andreimontchik/public/wiki)
 # [Linux](linux)
+  ## [CPU](cpu)
+  ## [Memory](memory)
+  ## [Disk](disk)
+  ## [Network](network)
