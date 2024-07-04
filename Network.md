@@ -1,7 +1,8 @@
 # Docs
 * The onload user guide: http://www.smallake.kr/wp-content/uploads/2015/12/SF-104474-CD-20_Onload_User_Guide.pdf
 
-# Firewall
+# Security
+## ufw
 * Check all installed firewall related packages: `dpkg -l | grep firewall`
 * Check the `ufw` (Uncomplicated Firewall) status: `sudo ufw status`
 * Configure `ufw`: 
@@ -13,7 +14,7 @@
   1. Confirm that `ufw` is enables: `sudo ufw status`.
   1. Check the `/var/log/ufw.log` `ufw` log for errors.
 
-# Fail2Ban
+## Fail2Ban
 1. Install: `sudo apt install fail2ban`
 1. Create the config file. Use `/etc/fail2ban/jail.conf` as reference 
    1. `sudo touch /etc/fail2ban/jail.local`
@@ -36,6 +37,7 @@
     1. Start the fail2ban service: `sudo systemctl start fail2ban`
     1. Enable fail2ban: `sudo systemctl enable fail2ban`
     1. Check `/var/log/fail2ban.log` for errors.
+    1. Check the fail2ban status and the list of banned IPs: `sudo fail2ban-client status sshd`
 
 # Util
 ## iftop
