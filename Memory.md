@@ -7,7 +7,7 @@
   1. enable swap file: `sudo swapon /swap.img`
 * Adjust swappiness:
   1. Check the current swappiness: `cat /proc/sys/vm/swappiness`
-  1. Temporarily deprioritize swappiness: `sudo sysctl vm.swappiness=10`
+  1. Temporarily deprioritize swappiness: `sudo sysctl -w vm.swappiness=10`
   1. Permanently deprioritize swappiness: 
      1. Add `vm.swappiness = 10` to `/etc/sysctl.conf`
      1. Reload the configuration: `sudo sysctl -p`
