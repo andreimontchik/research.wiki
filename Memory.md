@@ -5,10 +5,10 @@
   1. resize: `sudo fallocate -l 32G /swap.img`
   1. mark the file as swap: `sudo mkswap /swap.img`
   1. enable swap file: `sudo swapon /swap.img`
-* Deprioritize:
+* Adjust swappiness:
   1. Check the current swappiness: `cat /proc/sys/vm/swappiness`
-  1. Temporarily lower the swap priority: `sudo sysctl vm.swappiness=10`
-  1. Permanently lower the swap priority: 
+  1. Temporarily deprioritize swappiness: `sudo sysctl vm.swappiness=10`
+  1. Permanently deprioritize swappiness: 
      1. Add `vm.swappiness = 10` to `/etc/sysctl.conf`
      1. Reload the configuration: `sudo sysctl -p`
      1. Confirm that the swap is active: `swapon --show` 
