@@ -2,7 +2,7 @@
 # [Rust](rust)
 # [VSCode](vscode)
 # [Git](git)
-# [NodeJS](nodejs)
+# [Node.js](Node.js)
 # [StatsD](statsd)
 # [Programming Concepts](Programming-Concepts)
 
