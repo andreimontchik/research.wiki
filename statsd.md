@@ -5,6 +5,6 @@
 # Etsy StatsD
 ## Install 
 * Should be installed on the server running an application.
-1. [Install NodeJS](../../public/wiki/nodejs#installation)
+1. [Install Node.js](../../public/wiki/Node.js#installation)
 
 # Graphite
