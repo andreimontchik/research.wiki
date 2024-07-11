@@ -9,6 +9,7 @@
 1. Confirm that the image was downloaded: `sudo docker images`
 
 # Run
+1. Startup the Graphite container:
 ```
 sudo docker run -d\
  --name graphite\
@@ -20,3 +21,4 @@ sudo docker run -d\
  -p 8126:8126\
  graphiteapp/graphite-statsd
 ```
+1. Confirm that it started up: `sudo docker stats`
