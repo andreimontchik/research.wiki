@@ -4,7 +4,7 @@
 
 # [Install](https://graphite.readthedocs.io/en/latest/install.html#)
 1. [Install Docker](docker#install)
-1. Download the Graphite image to make sure it exists: `sudo docker pull ghcr.io/deniszh/graphite-statsd`
+1. Download the Graphite image to make sure it exists. Technically it is not necessary because running a container will download an image, but better to separate two distinct tasks: `sudo docker pull graphiteapp/graphite-statsd`
 1. Confirm that the image was downloaded: `docker images`
 
 # Run
