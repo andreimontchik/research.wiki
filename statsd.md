@@ -9,5 +9,4 @@
 * Update and use the [statsd_console.js](../../research/config/mainnet/statsd_console.js) or [statsd_graphite.js](../../research/config/mainnet/statsd_graphite.js). Refer to the [StatsD configuration example](https://github.com/statsd/statsd/blob/master/exampleConfig.js).
 
 ## Run
-* Console: `statsd ~/src/research/config/statsd_console.js`
-* Graphite: `tbd`
+* Console backend: `statsd ~/src/research/config/statsd_console.js`
