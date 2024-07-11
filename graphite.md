@@ -21,4 +21,4 @@ sudo docker run -d\
  -p 8126:8126\
  graphiteapp/graphite-statsd
 ```
-1. Confirm that it started up: `sudo docker stats`
+2. Confirm that it started up: `sudo docker stats`
