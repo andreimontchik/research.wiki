@@ -1,7 +1,7 @@
 # Docs
 * [Docker Docs](https://docs.docker.com/)
  
-# [Install](https://docs.docker.com/engine/install/ubuntu/):
+# [Install](https://docs.docker.com/engine/install/ubuntu/)
    1. `sudo apt update`
    1. `sudo apt install ca-certificates`
    1. Add Docker's official GPG key:
@@ -18,3 +18,6 @@
    1. `sudo apt update`
    1. Install the latest Docker version: `sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin`
    1. Verify the installation: `sudo docker run hello-world`
+
+# CLI
+* Container statistics: `docker stats`
