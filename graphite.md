@@ -4,4 +4,18 @@
 
 # [Install](https://graphite.readthedocs.io/en/latest/install.html#)
 1. [Install Docker](docker#install)
-1. Install the Graphite container: `sudo docker pull ghcr.io/deniszh/graphite-statsd`
+1. Download the Graphite image to make sure it exists: `sudo docker pull ghcr.io/deniszh/graphite-statsd`
+1. Confirm that the image was downloaded: `docker images`
+
+# Run
+```
+docker run -d\
+ --name graphite\
+ --restart=always\
+ -p 80:80\
+ -p 2003-2004:2003-2004\
+ -p 2023-2024:2023-2024\
+ -p 8125:8125/udp\
+ -p 8126:8126\
+ graphiteapp/graphite-statsd
+```
