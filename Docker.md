@@ -20,6 +20,14 @@
    1. Verify the installation: `sudo docker run hello-world`
 
 # CLI
-* Container statistics: `docker stats`
+## Images
 * Download an image from Docker registry: `sudo docker pull <IMAGE_NAME>`
 * Check the downloaded images: `sudo docker images`
+* Remove an image: `docker rmi IMAGE <REPOSITORY:TAG>`
+* Remove all unused images: `sudo docker prune -a`
+* Forcefully Remove all images: `docker rmi -f $(docker images -q)`
+## Containers
+* Statistics for running containers: `sudo docker stats`
+* List of all containers: `sudo docker ps -a`
+* Stop container: `sudo docker stop <CONTAINER_NAME>`
+* Remove container: `sudo docker rm <CONTAINER_ID>` 
