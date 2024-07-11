@@ -6,11 +6,11 @@
 1. [Install Docker](docker#install)
 1. Download the Graphite image to make sure it exists: `sudo docker pull graphiteapp/graphite-statsd`
    Technically it is not necessary because running a container will download an image, but better to separate two distinct tasks
-1. Confirm that the image was downloaded: `docker images`
+1. Confirm that the image was downloaded: `sudo docker images`
 
 # Run
 ```
-docker run -d\
+sudo docker run -d\
  --name graphite\
  --restart=always\
  -p 80:80\
