@@ -11,6 +11,3 @@
 ## Run
 * Console: `statsd ~/src/research/config/statsd_console.js`
 * Graphite: `tbd`
-
-# [Graphite](https://graphite.readthedocs.io/en/latest/index.html#)
-## [Install](https://graphite.readthedocs.io/en/latest/install.html#)
