@@ -21,3 +21,5 @@
 
 # CLI
 * Container statistics: `docker stats`
+* Download an image from Docker registry: `sudo docker pull <IMAGE_NAME>`
+* Check the downloaded images: `sudo docker images`
