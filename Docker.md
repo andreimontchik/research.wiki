@@ -15,3 +15,4 @@
         $(. /etc/os-release && echo "$VERSION_CODENAME") stable" | \
         sudo tee /etc/apt/sources.list.d/docker.list > /dev/null     
       ```
+      1. `sudo apt update`
