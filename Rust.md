@@ -50,3 +50,8 @@
 ## Review coredumps
 * Refer to Validator -> Where is it? -> Core dumps for the core dump config 
 * the binary location is  `target/debug` 
+
+# Third Party libraries
+## [Cadence - Statsd client](https://docs.rs/cadence/latest/cadence/)
+* [GitHub Repo](https://github.com/56quarters/cadence)
+* [API](https://docs.rs/cadence/1.4.0/cadence/all.html)
