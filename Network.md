@@ -113,6 +113,6 @@ net.core.wmem_max = 134217728
 * Show list of all NICs: `ip a`
 * Show current connection status of NICs: `nmcli device status`
 * Show local IP: `hostname -I`
-* Show public IP from external source: https://ifconfig.me/
+* Show public IP from external source: `curl ifconfig.me`
 * Turn WIFI on/off: `sudo nmcli radio wifi [on|off]`
 
