@@ -8,6 +8,10 @@
    Technically it is not necessary because running a container will download an image, but better to separate two distinct tasks
 1. Confirm that the image was downloaded: `sudo docker images`
 
+# Configure
+* [Default Port configuration](https://github.com/graphite-project/docker-graphite-statsd?tab=readme-ov-file#mapped-ports)
+1. Configure router to allow UDP packets to the Graphite StatsD port.
+
 # Run
 1. Startup the Graphite container:
 ```
