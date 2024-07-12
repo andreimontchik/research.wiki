@@ -10,7 +10,7 @@
 
 # Configure
 * [Default Port configuration](https://github.com/graphite-project/docker-graphite-statsd?tab=readme-ov-file#mapped-ports)
-1. Configure router to allow UDP packets to the Graphite StatsD port.
+1. Configure router to allow inbound UDP packets to the Graphite StatsD port.
 
 # Run
 1. Startup the Graphite container:
