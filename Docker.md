@@ -30,5 +30,6 @@
 * Statistics for running containers: `sudo docker stats`
 * List of all containers: `sudo docker ps -a`
 * Restart container: `sudo docker restart <CONTAINER_ID>`
+* Access container: `sudo docker exec -ti <CONTAINER_ID> /bin/bash`
 * Stop container: `sudo docker stop <CONTAINER_ID>`
 * Remove container: `sudo docker rm <CONTAINER_ID>` 
