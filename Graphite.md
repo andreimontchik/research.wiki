@@ -28,3 +28,6 @@ sudo docker run -d\
 2. Confirm that it started up: `sudo docker stats`
 3. Run the metrics load on Graphite server: `while true; do echo -n "example:$((RANDOM % 100))|c" | nc -w 1 -u 127.0.0.1 8125; done`
 4. Check out the Graphite Web: http://<GRAPHITE_SERVER_IP>:80
+
+# Clean
+1. Access the Docker container running Graphite.
