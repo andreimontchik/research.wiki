@@ -30,4 +30,4 @@ sudo docker run -d\
 4. Check out the Graphite Web: http://<GRAPHITE_SERVER_IP>:80
 
 # Clean
-1. Access the Docker container running Graphite.
+1. [Access the Docker container](docker#containers) that is running Graphite.
