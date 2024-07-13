@@ -30,4 +30,7 @@ sudo docker run -d\
 4. Check out the Graphite Web: http://<GRAPHITE_SERVER_IP>:80
 
 # Clean
-1. [Access the Docker container](docker#containers) that is running Graphite.
+1. [Access the Graphite Docker container](docker#containers).
+1. Navigate to the Graphite Whisper storage directory: `cd /opt/graphite/storage/whisper`
+1. Remove unwanted metrics, they are usually under the `statsd` and `statsd_count` directories.
+1. [Restart the Graphite Docker container](docker#containers).
