@@ -110,7 +110,8 @@ net.core.wmem_max = 134217728
 ## [Increase number of allowed open file descriptors](Disk#increase-number-of-allowed-open-file-descriptors)
 
 # CLI
-* Show list of all NICs: `ip a`
+* Show list of all NICs: `ip a` or `ifconfig`
+* Show routing table: `netstat -rn`
 * Show current connection status of NICs: `nmcli device status`
 * Show local IP: `hostname -I`
 * Show public IP from external source: `curl ifconfig.me`
