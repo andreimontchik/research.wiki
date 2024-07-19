@@ -13,24 +13,24 @@
 
 # Clone
   1. [Add the SSH pubkey](Linux#ssh) to GitHub account: https://github.com/settings/keys
-  1. Check SSH access: ssh -vT git@github.com
-  1. request to add your Git account as collabrator to GitHub repo
+  1. Check SSH access: ``ssh -vT git@github.com`
+  1. request to add your Git account as collaborator to GitHub repo
   1. Use SSH to clone GIT repos
   
 # Branch
-  * Show: `remote branches: git branch -r`
+  * Show: `remote branches: `git branch -r`
   * Create:
-    * Create Local Branch: git checkout -b <new-branch-name>
-    * Push to remote repo: git push --set-upstream origin <new-branch-name>
-    * Branch from the commit: git checkout -b <new branch name> <commid id>
-    * Check if remote branch exists: git branch -r | grep <branch name>
+    * Create Local Branch: `git checkout -b <new-branch-name>`
+    * Push to remote repo: `git push --set-upstream origin <new-branch-name>`
+    * Branch from the commit: `git checkout -b <new branch name> <commid id>`
+    * Check if remote branch exists: `git branch -r | grep <branch name>`
   * Remove:
-    * Local: git branch -d <branch name>
-    * Remote: git push origin --delete <brach name>
+    * Local: `git branch -d <branch name>`
+    * Remote: `git push origin --delete <brach name>`
 
 # Cleanup
   * `git remote prune origin` Or `git fetch origin --prune`
-  * Remove all untracked files: git clean -fdx
+  * Remove all untracked files: `git clean -fdx`
 
 # Diff
   * File names only: git diff --name-only release/raptor
