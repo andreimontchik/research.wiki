@@ -18,7 +18,7 @@
   1. Use SSH to clone GIT repos
   
 # Branch
-  * Show: `remote branches: `git branch -r`
+  * Show remote branches: `git branch -r`
   * Create:
     * Create Local Branch: `git checkout -b <new-branch-name>`
     * Push to remote repo: `git push --set-upstream origin <new-branch-name>`
