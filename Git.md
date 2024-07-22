@@ -50,11 +50,13 @@
 
 # Commit
   * Add new files: `git add .`
+  * Review changes in the specific commit: `git show <commit-hash>`
+  * Show changes in local commits: `git log origin/main..HEAD -p`
   * Discard the uncommitted change: `git checkout -- <filename>`
   * Undo the last commit:
     * Preserve the changes as uncommitted: `git reset --soft HEAD~1`
     * Discard the changes: `git reset --hard HEAD~1`
-  * Undo a single fileL `git checkout [commit ID] -- path/to/file`
+  * Undo a single file: `git checkout [commit ID] -- path/to/file`
   * Merge the specific commit: `git cherry-pick <commit id>`
   * Check which branches contains the commit: `git branch -a --contains <commit id>`
   * Show Last n commits: `git log --pretty-oneline | head -n`
