@@ -79,9 +79,9 @@
   Use git push --force-with-lease instead of git push --force to update a branch where you have changed history.
 
 # Tag
-    https://git-scm.com/book/en/v2/Git-Basics-Tagging
-  git tag -a <tag name> -m <Tag description>
-  git push origin <tag name>
-  to review: git show <tag name>
-  to checkout: git checkout <tag name>
+  https://git-scm.com/book/en/v2/Git-Basics-Tagging
+  * `git tag -a <tag name> -m <Tag description>`
+  * `git push origin <tag name>`
+  * to review: `git show <tag name>`
+  * to checkout: `git checkout <tag name>`
 
