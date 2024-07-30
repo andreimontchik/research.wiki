@@ -32,7 +32,7 @@
   * from the root: `find / -name "docker-compose*"`
 * Find the program location: `which python3` or `type -a python3` or `command -v python3`
 * Recursive search in files starting from current directory: `find . -name "*.ts" -exec grep -H "extends Assignable" {} +`
-* Search with regular expression: `grep -iE "cpu|disk| *`
+* Search with regular expression: `grep -iE "cpu|disk" *`
 
 # Users and groups
 * The users/groups configuration file: `/etc/group`
