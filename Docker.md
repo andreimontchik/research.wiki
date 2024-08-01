@@ -20,6 +20,7 @@
    1. Verify the installation: `sudo docker run hello-world`
 
 # CLI
+
 ## Images
 * Download an image from Docker registry: `sudo docker pull <IMAGE_NAME>`
 * Check the downloaded images: `sudo docker images`
@@ -44,7 +45,7 @@
 * Stop container: `sudo docker stop <CONTAINER_ID>`
 * Remove container: `sudo docker rm <CONTAINER_ID>` 
 
-# Services
+## Services
 * List of services: 
 * Start a service: `docker-compose start <SERVICE_NAME>` Or `docker-compose up -d <SERVICE_NAME>`
   * in foreground: `docker-compose up <SERVICE_NAME>`
@@ -52,3 +53,8 @@
 * Access a service: `docker-compose exec <SERVICE_NAME> bash`
 * Stop a service: `docker-compose stop <SERVICE_NAME>`
 * Remove a service: ` docker-compose rm <SERVICE_NAME>`
+
+## Networks
+* List of networks: `docker network ls`
+* Network info: `docker network inspect cpp_dev`
+
