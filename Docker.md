@@ -34,7 +34,8 @@
 * List of all containers: `sudo docker ps -a`
 * List container mounts: `docker inspect -f '{{ .Mounts }}' <container id>`
 * Start a container: `docker start <CONTAINER_ID>`
-* List of processed in a container: `docker top <CONTAINER_ID>`
+* List of processes in a container: `docker top <CONTAINER_ID>`
+* Container logs: `docker logs <CONTAINER_ID> | less`
 * Restart container: `sudo docker restart <CONTAINER_ID>`
 * Access container: `sudo docker exec -ti <CONTAINER_ID> /bin/bash`
 * Stop container: `sudo docker stop <CONTAINER_ID>`
@@ -44,3 +45,5 @@
 * List of services: 
 * Start a service: `docker-compose start <SERVICE_NAME>` Or `docker-compose up -d <SERVICE_NAME>`
   * in foreground: `docker-compose up <SERVICE_NAME>`
+* Service logs: `docker-compose logs <SERVICE_NAME>`
+* Access a service: `docker-compose exec <SERVICE_NAME> bash`
