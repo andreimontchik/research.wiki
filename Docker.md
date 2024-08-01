@@ -62,3 +62,5 @@
 
 ## Util
 * Remove all orphan containers, images w/o containers, unused networks etc: `docker system prune -a`
+* Copy into container: `docker cp <FILE> <CONTAINER_ID>:/<DESTINATION>/`
+* Copy from container: `docker cp <CONTAINER_ID>:/<FILE> /<DESTINATION>/`
