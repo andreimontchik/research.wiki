@@ -28,12 +28,19 @@
 * Remove an image: `docker rmi IMAGE <REPOSITORY:TAG>`
 * Remove all unused images: `sudo docker prune -a`
 * Forcefully Remove all images: `docker rmi -f $(docker images -q)`
+
 ## Containers
 * Statistics for running containers: `sudo docker stats`
 * List of all containers: `sudo docker ps -a`
 * List container mounts: `docker inspect -f '{{ .Mounts }}' <container id>`
+* Start a container: `docker start <CONTAINER_ID>`
 * List of processed in a container: `docker top <CONTAINER_ID>`
 * Restart container: `sudo docker restart <CONTAINER_ID>`
 * Access container: `sudo docker exec -ti <CONTAINER_ID> /bin/bash`
 * Stop container: `sudo docker stop <CONTAINER_ID>`
 * Remove container: `sudo docker rm <CONTAINER_ID>` 
+
+# Services
+* List of services: 
+* Start a service: `docker-compose start <SERVICE_NAME>` Or `docker-compose up -d <SERVICE_NAME>`
+  * in foreground: `docker-compose up <SERVICE_NAME>`
