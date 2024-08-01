@@ -43,7 +43,9 @@
 * Restart container: `sudo docker restart <CONTAINER_ID>`
 * Access container: `sudo docker exec -ti <CONTAINER_ID> /bin/bash`
 * Stop container: `sudo docker stop <CONTAINER_ID>`
-* Remove container: `sudo docker rm <CONTAINER_ID>` 
+* Stop all running containers: `docker stop $(docker ps -aq)`
+* Remove a container: `sudo docker rm <CONTAINER_ID>` 
+* Remove all containers: `docker container rm $(docker container ls -aq)`
 
 ## Services
 * List of services: 
@@ -58,3 +60,5 @@
 * List of networks: `docker network ls`
 * Network info: `docker network inspect cpp_dev`
 
+## Util
+* Remove all orphan containers, images w/o containers, unused networks etc: `docker system prune -a`
