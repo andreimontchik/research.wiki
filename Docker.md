@@ -47,3 +47,5 @@
   * in foreground: `docker-compose up <SERVICE_NAME>`
 * Service logs: `docker-compose logs <SERVICE_NAME>`
 * Access a service: `docker-compose exec <SERVICE_NAME> bash`
+* Stop a service: `docker-compose stop <SERVICE_NAME>`
+* Remove a service: ` docker-compose rm <SERVICE_NAME>`
