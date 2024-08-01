@@ -29,6 +29,7 @@
 ## Containers
 * Statistics for running containers: `sudo docker stats`
 * List of all containers: `sudo docker ps -a`
+* List of processed in a containter: `docker top <CONTAINER_ID>`
 * Restart container: `sudo docker restart <CONTAINER_ID>`
 * Access container: `sudo docker exec -ti <CONTAINER_ID> /bin/bash`
 * Stop container: `sudo docker stop <CONTAINER_ID>`
