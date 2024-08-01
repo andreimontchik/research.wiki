@@ -34,6 +34,9 @@
 * List of all containers: `sudo docker ps -a`
 * List container mounts: `docker inspect -f '{{ .Mounts }}' <container id>`
 * Start a container: `docker start <CONTAINER_ID>`
+* Container info: `docker inspect <CONTAINER_ID>`
+  * Container status: `docker inspect --format='{{.State.Status}}' <CONTAINER_ID>`
+  * Container mappings: `docker inspect -f '{{ .Mounts }}' <CONTAINER_ID>`
 * List of processes in a container: `docker top <CONTAINER_ID>`
 * Container logs: `docker logs <CONTAINER_ID> | less`
 * Restart container: `sudo docker restart <CONTAINER_ID>`
