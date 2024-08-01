@@ -23,13 +23,16 @@
 ## Images
 * Download an image from Docker registry: `sudo docker pull <IMAGE_NAME>`
 * Check the downloaded images: `sudo docker images`
+* Build an image: `docker build <IMAGE_NAME>`
+* Run an image: `docker run <IMAGE_NAME>`
 * Remove an image: `docker rmi IMAGE <REPOSITORY:TAG>`
 * Remove all unused images: `sudo docker prune -a`
 * Forcefully Remove all images: `docker rmi -f $(docker images -q)`
 ## Containers
 * Statistics for running containers: `sudo docker stats`
 * List of all containers: `sudo docker ps -a`
-* List of processed in a containter: `docker top <CONTAINER_ID>`
+* List container mounts: `docker inspect -f '{{ .Mounts }}' <container id>`
+* List of processed in a container: `docker top <CONTAINER_ID>`
 * Restart container: `sudo docker restart <CONTAINER_ID>`
 * Access container: `sudo docker exec -ti <CONTAINER_ID> /bin/bash`
 * Stop container: `sudo docker stop <CONTAINER_ID>`
