@@ -48,7 +48,7 @@
 * Remove all containers: `docker container rm $(docker container ls -aq)`
 
 ## Services
-* List of services: 
+* List of services: `docker-compose ps`
 * Start a service: `docker-compose start <SERVICE_NAME>` Or `docker-compose up -d <SERVICE_NAME>`
   * in foreground: `docker-compose up <SERVICE_NAME>`
 * Service logs: `docker-compose logs <SERVICE_NAME>`
