@@ -64,12 +64,4 @@ Create Launch configuration to run application that uses the library. Example:
          "rust"
      ],
    }
-  ```
-# Support C++ 
-* Install the `C/C++ Extension Pack` from Microsoft
-* Enable the C++20 support:a dd `"-std=c++20",` to the build task in `tasks.json`
-* C++ source formatting:
-   * save curly brackets on the same line and set number of symbols in the line to 130: Settings -> search for `C_CPP.clang_format_fallbackStyle` and save with `{ BasedOnStyle: Google, IndentWidth: 4, ColumnLimit: 130 }`
-
-# Support MD files
-* install the `Markdown Preview Github Styling` plugin
+```
