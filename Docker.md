@@ -27,7 +27,6 @@
 * Build an image: `docker build <IMAGE_NAME>`
 * Run an image: `docker run <IMAGE_NAME>`
 * Remove an image: `docker rmi IMAGE <REPOSITORY:TAG>`
-* Remove all unused images: `sudo docker prune -a`
 * Forcefully Remove all images: `docker rmi -f $(docker images -q)`
 
 ## Containers
