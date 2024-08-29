@@ -1,5 +1,6 @@
 # Docs
 * [Docker Docs](https://docs.docker.com/)
+* [Dockerfile reference](https://docs.docker.com/reference/dockerfile/)
  
 # [Install](https://docs.docker.com/engine/install/ubuntu/)
    1. `sudo apt update`
