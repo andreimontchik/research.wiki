@@ -41,6 +41,18 @@
   * Between commits:
     * `git diff b509834813184d3be0f1e536ed9275ef2ec57610 80c88fb6c407135223644d0d99bb504d980bc4f1 --name-only`
     * `git diff b509834813184d3be0f1e536ed9275ef2ec57610 80c88fb6c407135223644d0d99bb504d980bc4f1 cpp/bin/env`
+  * Between specific tabs: 
+    ```
+       git diff --color-moved-ws=ignore-all-space,ignore-space-change,ignore-space-at-eol trading-release-dist-687..trading-release-dist-737 -- \
+       'engine/*' \
+       'raptor-cgw/*' \
+       'raptor-commons/api/*' \
+       'raptor-sbe-api/*' \
+       'raptor-stats/*' \
+       'assets/*' \
+       ':!*Spec.scala' \
+       ':!*src/test/*'
+    ```
 
 # Stash
   * Save:  git stash push -m "my_stash"
