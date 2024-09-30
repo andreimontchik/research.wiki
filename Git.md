@@ -43,15 +43,11 @@
     * `git diff b509834813184d3be0f1e536ed9275ef2ec57610 80c88fb6c407135223644d0d99bb504d980bc4f1 cpp/bin/env`
   * Between tags: 
     ```
-       git diff --color-moved-ws=ignore-all-space,ignore-space-change,ignore-space-at-eol trading-release-dist-687..trading-release-dist-737 -- \
-       'engine/*' \
-       'raptor-cgw/*' \
-       'raptor-commons/api/*' \
-       'raptor-sbe-api/*' \
-       'raptor-stats/*' \
-       'assets/*' \
-       ':!*Spec.scala' \
-       ':!*src/test/*'
+    git diff --color-moved-ws=ignore-all-space,ignore-space-change,ignore-space-at-eol trading-release-dist-744..trading-release-dist-755 -- \
+   'raptor-sbe-api/*' \
+   'raptor-commons/api/*' \
+   'raptor-cgw/*' \
+   'raptor-cgwr/*'
     ```
 
 # Stash
