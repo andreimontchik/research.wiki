@@ -53,7 +53,7 @@ The console app to visualize network bandwidth. [Documentation](https://www.linu
 ## [net-tools](https://www.geeksforgeeks.org/netstat-command-linux/)
 Collection of networking tools.
 ### netstat
-* Install: `apt-get install net-tools`
+* Install: `sudo apt install net-tools`
 * List of network interfaces: `netstat -i`
 * Review routing table: `netstat -nr`
 * Review multicast groups: `netstat -g`
