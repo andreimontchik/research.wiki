@@ -57,7 +57,7 @@
 
 # Archiving
 * Archive files: `tar -czvf archive.tar.gz file1 file2`
-* Archive directory: `tar -czvf archive-name.tar.gz /path/to/directory`
+* Archive directory: `tar -czvf archive-name.tar.gz directory/*`
 * View the archive contents: `tar -tvf archive.tar.gz`
 * Test the archive:
   * zst: `zstd --test archive.tar.zst`
