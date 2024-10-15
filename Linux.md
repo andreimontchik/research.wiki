@@ -56,7 +56,7 @@
 * Configure SSH key based authentication: run `ssh-copy-id username@host` on the client machine.
 
 # Archiving
-* Archive files: `tar -cvzf archive.tar.gz file1 file2`
+* Archive files: `tar -czvf archive.tar.gz file1 file2`
 * Archive directory: `tar -czvf archive-name.tar.gz /path/to/directory`
 * View the archive contents: `tar -tvf archive.tar.gz`
 * Test the archive:
