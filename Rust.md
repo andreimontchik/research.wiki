@@ -4,6 +4,7 @@
 * [Rust by Example](https://doc.rust-lang.org/rust-by-example/index.html)
 * [The Rustonomicon - the Dark Arts of Unsafe Rust](https://doc.rust-lang.org/nomicon/intro.html)
 * [The Little Book of Rust Macros](https://veykril.github.io/tlborm/introduction.html)
+* [Rust Playground](https://play.rust-lang.org/?version=stable&mode=debug&edition=2021)
 
 # How To
 
