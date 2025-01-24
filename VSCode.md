@@ -7,7 +7,9 @@
     1. Extract from the downloaded archive and move to the Applications folder. 
 
 # Configure
-1. Create or replace the `~/.config/Code/User/settings.json` file contents with the following:
+1. Create or replace the `settings.json` file contents with the following. File location:
+   * Linux: `~/.config/Code/User/`
+   * MacOS: `/Users/andrei/Library/Application Support/Code/User/`
 ```
 {
     "workbench.colorTheme": "Visual Studio Light",
