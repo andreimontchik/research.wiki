@@ -23,7 +23,7 @@
     },
     "editor.rulers": [],
     "editor.hover.delay": 2000,
-    "editor.fontFamily": "Consolas, 'Courier New', monospace",
+    "editor.fontFamily": "'Fira Code', monospace",
     "editor.fontLigatures": true,
     "editor.fontWeight": "400",
     "editor.fontSize": 14,
