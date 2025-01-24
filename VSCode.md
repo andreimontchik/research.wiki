@@ -12,7 +12,12 @@
    * MacOS: `/Users/andrei/Library/Application Support/Code/User/`
 ```
 {
-    "workbench.colorTheme": "Visual Studio Light",
+    "workbench.colorTheme": "Default Light+",
+    "workbench.colorCustomizations": {
+        "editor.lineHighlightBackground": "#F3EFEE",
+        "editor.background": "#FFFFFF",  // Set to white for a lighter background
+        "editor.foreground": "#000000"
+    },
     "workbench.colorCustomizations": {
         "editor.lineHighlightBackground": "#F3EFEE"
     },
