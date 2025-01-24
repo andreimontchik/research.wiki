@@ -1,6 +1,10 @@
 # Install
-1. [Download deb archive](https://code.visualstudio.com/download)
-1. Install: `sudo dpkg -i code_xxx.deb`
+  * Linux:
+    1. [Download deb archive](https://code.visualstudio.com/download)
+    1. Install: `sudo dpkg -i code_xxx.deb`
+  * MacOS:
+    1. Download: https://code.visualstudio.com/
+    1. Extract from the downloaded archive and move to the Applications folder. 
 
 # Configure
 1. Create or replace the `~/.config/Code/User/settings.json` file contents with the following:
