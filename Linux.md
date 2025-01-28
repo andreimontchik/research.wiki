@@ -52,7 +52,7 @@
   1. `sudo apt-get update`
   1. `sudo apt-get install openssh-server`
   1. Start the server `sudo service ssh start` or `sudo systemctl start ssh`
-* Generate SSH key for the new user on the client machine: `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
+* Generate SSH key for the new user on the client machine: `ssh-keygen -t ed25519 -C "your_email@example.com"`
 * Configure SSH key based authentication: run `ssh-copy-id username@host` on the client machine.
 
 # Archiving
