@@ -15,6 +15,7 @@
 
 # How to
 ## Partition and format new Disk
+1. Install `fdisk`: `sudo apt install fdisk`.
 1. Install the `gdisk` util to create partitions larger than 2TB: `sudo apt install gdisk`.  
 1. Identify the disk: `sudo fdisk -l`.
 1. Run gdisk for the selected disk: `sudo gdisk /dev/nvme1n1`.
