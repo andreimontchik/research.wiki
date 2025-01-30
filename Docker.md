@@ -40,6 +40,7 @@
   * Container mappings: `docker inspect -f '{{ .Mounts }}' <CONTAINER_ID>`
 * List of processes in a container: `docker top <CONTAINER_ID>`
 * Container logs: `docker logs <CONTAINER_ID> | less`
+  * `sudo docker logs <CONTAINDER_ID> -n 100 -f --timestamps`
 * Restart container: `sudo docker restart <CONTAINER_ID>`
 * Access container: `sudo docker exec -ti <CONTAINER_ID> /bin/bash`
 * Stop container: `sudo docker stop <CONTAINER_ID>`
