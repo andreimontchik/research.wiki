@@ -7,6 +7,7 @@
     1. Extract from the downloaded archive and move to the Applications folder. 
 
 # Configure
+1. Install the 'gnome-tweaks': `sudo apt install gnome-tweaks`
 1. Create or replace the `settings.json` file contents with the following. File location:
    * Linux: `~/.config/Code/User/`
    * MacOS: `/Users/andrei/Library/Application Support/Code/User/`
