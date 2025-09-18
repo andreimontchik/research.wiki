@@ -29,6 +29,7 @@
     "git.enableSmartCommit": true,
     "git.confirmSync": false,
     "terminal.integrated.fontWeight": "normal",
+    "terminal.integrated.fontFamily": "Courier New",
 }
 ```
 1. Restart VSCode.
