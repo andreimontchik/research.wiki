@@ -19,9 +19,6 @@
         "editor.background": "#FFFFFF",  // Set to white for a lighter background
         "editor.foreground": "#000000"
     },
-    "workbench.colorCustomizations": {
-        "editor.lineHighlightBackground": "#F3EFEE"
-    },
     "editor.rulers": [],
     "editor.hover.delay": 2000,
     "editor.fontFamily": "'Fira Code', monospace",
@@ -29,9 +26,6 @@
     "editor.fontWeight": "400",
     "editor.fontSize": 14,
     "editor.formatOnSave": true,
-    "rust-analyzer.rustfmt.extraArgs": [
-        "+nightly"
-    ],
     "git.enableSmartCommit": true,
     "git.confirmSync": false,
     "terminal.integrated.fontWeight": "normal",
