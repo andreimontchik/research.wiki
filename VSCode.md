@@ -37,23 +37,9 @@
 # Support Rust
 ## Install and configure Rust extensions
 * Install the `rust-analyzer` extension to support Rust.
-* Install the CODELLDB plugin for debugging.
-* Enable imports formatting:
-  1. Switch to the nightly rust: `rustup default nightly`
-  1. Create or replace the `rustfmt.toml` file in the root project directory with the following:
-     ```
-     imports_granularity = "One"
-     group_imports = "One"
-     use_field_init_shorthand = true
+* Install the CodeLLDB plugin by Vadim Chugunov for debugging.
+* Restart VSCode.
 
-     # Maximum line length
-     max_width=105
-     ```
-  1. Add the following to the Global `~/.config/Code/User/settings.json`. 
-     ```
-     "rust-analyzer.rustfmt.extraArgs": ["+nightly"]
-     ```
-   1. Restart VSCode.
 ## Debug Rust library
 Create Launch configuration to run application that uses the library. Example: 
 ```
