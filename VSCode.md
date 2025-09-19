@@ -13,10 +13,10 @@
    * MacOS: `/Users/andrei/Library/Application Support/Code/User/`
 ```
 {
-    "workbench.colorTheme": "Default Light+",
+    "workbench.colorTheme": "Default Light Modern",
     "workbench.colorCustomizations": {
         "editor.lineHighlightBackground": "#F3EFEE",
-        "editor.background": "#FFFFFF",  // Set to white for a lighter background
+        "editor.background": "#FFFFFF", // Set to white for a lighter background
         "editor.foreground": "#000000"
     },
     "editor.rulers": [],
@@ -30,6 +30,8 @@
     "git.confirmSync": false,
     "terminal.integrated.fontWeight": "normal",
     "terminal.integrated.fontFamily": "Courier New",
+    "lldb.useBundled": true,
+    "lldb.verboseLogging": true,
 }
 ```
 1. Restart VSCode.
