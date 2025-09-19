@@ -1,7 +1,7 @@
 # Install
   * Linux:
     1. [Download deb archive](https://code.visualstudio.com/download)
-    1. Install: `sudo dpkg -i code_xxx.deb`
+    1. Install: `sudo apt update; sudo apt install ./code_xxx.deb`
   * MacOS:
     1. Download: https://code.visualstudio.com/
     1. Extract from the downloaded archive and move to the Applications folder. 
