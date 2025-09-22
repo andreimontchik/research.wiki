@@ -39,7 +39,7 @@
 * List of users: `sudo cat /etc/group`
 * List of groups: `groups`
 * Users in a group: `grep docker /etc/group`
-* Create new user: `sudo adduser sol`
+* Create new user: `sudo adduser andrei`
 * Add user to a group: `sudo usermod -aG docker andrei`
   * Add user to the sudoers  group:`sudo usermod -aG sudo andrei`
   * Confirm that the user was added to a group: `groups andrei`
@@ -73,7 +73,7 @@
 
 # Data transfer
 * Copy file from host: `scp andrei@64.233.160.01:/home/andrei/data/account_update.json .`
-* Copy directory from host: `scp -r sol@64.233.160.01:/home/andrei/data/ .`
+* Copy directory from host: `scp -r andrei@64.233.160.01:/home/andrei/data/ .`
 * Copy file to network host: `scp account_update.json andrei@64.233.160.01:/home/andrei/data`
 * Copy directory to network host: `scp -r data andrei@76.16.6.193:/tmp`
 
