@@ -11,7 +11,7 @@
   1. Add the default SSH rule to `ufw`: `sudo ufw allow ssh`. 
   1. Confirm that the rule is added to `/etc/ufw/user.rules` and `/etc/ufw/user6.rules`.
   1. Enable `ufw`. Note, that if SSH access is misconfigured, the SSH connectivity will be lost!: `sudo ufw enable`.
-  1. Confirm that `ufw` is enables: `sudo ufw status`.
+  1. Confirm that `ufw` is enabled: `sudo ufw status`.
   1. Check the `/var/log/ufw.log` `ufw` log for errors.
 
 ## Fail2Ban
