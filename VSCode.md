@@ -39,6 +39,8 @@
 # Support Rust
 ## Install and configure Rust extensions
 * Install the `rust-analyzer` extension to support Rust.
+* Install the following system libraries are installed, they are required by `codelldb`: `sudo apt install build-essential libstdc++-12-dev libclang-dev
+`
 * Install the CodeLLDB plugin by Vadim Chugunov for debugging.
 * Restart VSCode.
 
