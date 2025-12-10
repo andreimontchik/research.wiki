@@ -20,7 +20,20 @@
         "editor.foreground": "#000000"
     },
     "editor.rulers": [],
-    "editor.hover.delay": 2000,
+    "editor.hover.enabled": false,
+    "editor.suggest.preview": false,
+    "editor.quickSuggestions": {
+        "other": false,
+        "comments": false,
+        "strings": false
+    },
+    "editor.suggestOnTriggerCharacters": false,
+    "editor.suggest.showWords": false,
+    "rust-analyzer.hover.actions.enable": false,
+    "rust-analyzer.hover.actions.updateTest.enable": false,
+    "rust-analyzer.hover.actions.debug.enable": false,
+    "rust-analyzer.hover.actions.gotoTypeDef.enable": false,
+    "rust-analyzer.hover.actions.implementations.enable": false,
     "editor.fontFamily": "'Fira Code', monospace",
     "editor.fontLigatures": true,
     "editor.fontWeight": "400",
