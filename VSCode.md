@@ -47,18 +47,19 @@
 ## Debug Rust library
 Create Launch configuration to run application that uses the library. Example: 
 ```
-   {
-     "type": "lldb",
-     "request": "launch",
-     "name": "Debug Test Validator",
-     "program": "solana-test-validator",
-     "args": [
-        "--geyser-plugin-config",
-        "/home/andrei/.config/solana/plugin_config.localnet.json"
-     ],
-     "cwd": "/home/andrei/work/playground",
-     "sourceLanguages": [
-         "rust"
-     ],
-   }
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "LQE",
+            "type": "lldb",
+            "request": "launch",
+            "program": "${workspaceFolder}/target/debug/lqe",
+            "args": [],
+            "cwd": "${workspaceFolder}",
+            "envFile": "${workspaceFolder}/dev.env",
+            "stopOnEntry": false
+        }
+    ]
+}
 ```
