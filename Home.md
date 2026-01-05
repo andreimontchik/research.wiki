@@ -2,7 +2,7 @@
 # [Rust](rust)
 # [VSCode](vscode)
 # [Git](git)
-# [Node.js](Node.js)
+# [JavaScript](JavaScript)
 # [Docker](docker)
 # [StatsD](statsd)
 # [Graphite](graphite)
