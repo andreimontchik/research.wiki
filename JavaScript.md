@@ -12,6 +12,13 @@
    nvm use
    nvm install
    ```
+## Upgrade Dependencies
+1. `npm outdated`
+1. `rm -rf node_modules`
+1. `rm package-lock.json`
+1. `npm install`
+1. `rm -rf dist`
+1. `npm run build`
 
 ## TypeScript
 ### Installation
