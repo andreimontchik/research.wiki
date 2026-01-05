@@ -5,5 +5,5 @@
   * [Disk](disk)
   * [Network](network)
 * [JavaScript](JavaScript)
-  * [Node.js](JavaScript/#Node.js)
-  * [TypeScript](TypeScript)
+  * [Node.js](JavaScript/#nodejs)
+  * [TypeScript](JavaScript/#typescript)
