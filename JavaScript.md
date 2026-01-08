@@ -25,9 +25,3 @@
 1. Install TypeScript: `npm install --save-dev typescript`
 1. Verify the TypeScript installation: `npx tsc -v`
 1. Install tsx: `npm install -D tsx typescript`
-
-### ts-node
-1. Install ts-node: `npm install --save-dev ts-node`
-1. Verify the ts-node installation: `npx ts-node --version`
-1. Install the required packages: `npm install`
-1. Install official type definitions for the BN package: `npm install --save-dev @types/bn.js`
