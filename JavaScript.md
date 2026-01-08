@@ -24,9 +24,7 @@
 ### Installation
 1. Install TypeScript: `npm install --save-dev typescript`
 1. Verify the TypeScript installation: `npx tsc -v`
-
-### tsx
-1. Install tsx: `npm install -D tsx`
+1. Install tsx: `npm install -D tsx typescript`
 
 ### ts-node
 1. Install ts-node: `npm install --save-dev ts-node`
