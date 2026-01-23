@@ -8,7 +8,7 @@
 
 # Configure
 1. Linux: make sure that the "Fractional Scaling" is disabled in Displays configuration, otherwise fonts might be blury.
-1. Create or replace the `settings.json` file contents with the following. File location:
+1. Create or replace the `settings.json` file contents with the following to set fonts, disable annoying suggestions etc. File location:
    * Linux: `~/.config/Code/User/`
    * MacOS: `/Users/andrei/Library/Application Support/Code/User/`
 ```
@@ -47,6 +47,10 @@
     "lldb.verboseLogging": true,
 }
 ```
+1. Configure the keyboard shortcut to manually request CoPilot suggestions: 
+   1. Open the Keyboard Shortcuts: `Ctrl+K Ctrl+s`.
+   1. Search for "GitHub Copilot: Open Completions Panel".
+   1. Assign the `Ctrl+Shift+0` key sequence.
 1. Restart VSCode.
 
 # Support Rust
