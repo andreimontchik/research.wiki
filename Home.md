@@ -1,4 +1,4 @@
-#[Solana](solana)
+# [Solana](solana)
 
 # [Linux](linux)
 
