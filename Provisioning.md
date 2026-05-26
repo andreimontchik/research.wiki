@@ -34,7 +34,7 @@
            ```
        1. Update the system fonts cache: `sudo fc-cache -f -v`
    * MacOS: Instal FiraCode fonts: https://github.com/tonsky/FiraCode/releases
-1. Lynis - audit system configuration and rootkits: `sudo apt update; sudo apt install lynis`
+1. rkhunter - audit rootkits: tbd
 1. ClamAV - the Malware/virus scanner
    ```
    sudo apt install clamav
