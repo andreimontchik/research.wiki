@@ -7,13 +7,9 @@
 1. Restart terminal and check the nvm installation: `nvm --version`
 1. Install the desired NodeJS version: 
    * `nvm install 24`
-   * or create the `.nvmrc` file and specify the required NodeJS version in it.
+   * or create the `.nvmrc` file and specify the required NodeJS version in it: `nvm use; nvm install`
 1. Check the NodeJS: `node --version`
-1. If different, install and use the configured NodeJS version:
-   ```
-   nvm use
-   nvm install
-   ```
+
 ## Upgrade Dependencies
 1. `npm outdated`
 1. `rm -rf node_modules`
