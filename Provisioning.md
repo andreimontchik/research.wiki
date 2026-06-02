@@ -23,6 +23,7 @@
 1. Install Chrome:
    1. Download from https://www.google.com/chrome
    1. `sudo apt install <chrome .deb file>`
+   1. Disable running in background and graphics acceleration in Chrome: Settings -> System
 1. Install additional fonts: 
    * Linux:
      1. `sudo apt install fonts-roboto fonts-cascadia-code fonts-firacode`
