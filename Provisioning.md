@@ -20,6 +20,9 @@
 1. Configure keyboard and mouse. Apple Magic Keyboard and Logitech Mx Master 3S connected via Bluetooth.
 1. Attach and configure additional monitor:
    Linux: * Scale 200%
+1. Install Chrome:
+   1. Download from https://www.google.com/chrome
+   1. `sudo apt install <chrome .deb file>`
 1. Install additional fonts: 
    * Linux:
      1. `sudo apt install fonts-roboto fonts-cascadia-code fonts-firacode`
