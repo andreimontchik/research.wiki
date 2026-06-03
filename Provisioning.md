@@ -75,7 +75,7 @@
      1. Install the `ethtool`: `sudo apt install ethtool`
      1. `sudo ethtool <NIC> | grep Speed`
 1. Confirm that the system clock is synchronized: `timedatectl status`. If not install ntp.
-1. [Create the `andrei` user and add it to the `sudo` group](../../public/wiki/Linux#users-and-groups)
+1. [Create the `andrei` user and add it to the `sudo` and `systemd-journal` groups](../../public/wiki/Linux#users-and-groups)
 1. Re-login as `andrei`.
 1. Restrict user access to specific users or groups.
 1. Install or update SSH agent:
