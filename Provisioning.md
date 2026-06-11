@@ -20,6 +20,10 @@
 1. Configure keyboard and mouse. Apple Magic Keyboard and Logitech Mx Master 3S connected via Bluetooth.
 1. Attach and configure additional monitor:
    Linux: * Scale 200%
+1. Install Chrome:
+   1. Download from https://www.google.com/chrome
+   1. `sudo apt install <chrome .deb file>`
+   1. Disable running in background and graphics acceleration in Chrome: Settings -> System
 1. Install additional fonts: 
    * Linux:
      1. `sudo apt install fonts-roboto fonts-cascadia-code fonts-firacode`
@@ -34,7 +38,7 @@
            ```
        1. Update the system fonts cache: `sudo fc-cache -f -v`
    * MacOS: Instal FiraCode fonts: https://github.com/tonsky/FiraCode/releases
-1. Lynis - audit system configuration and rootkits: `sudo apt update; sudo apt install lynis`
+1. rkhunter - audit rootkits: tbd
 1. ClamAV - the Malware/virus scanner
    ```
    sudo apt install clamav
@@ -71,7 +75,7 @@
      1. Install the `ethtool`: `sudo apt install ethtool`
      1. `sudo ethtool <NIC> | grep Speed`
 1. Confirm that the system clock is synchronized: `timedatectl status`. If not install ntp.
-1. [Create the `andrei` user and add it to the `sudo` group](../../public/wiki/Linux#users-and-groups)
+1. [Create the `andrei` user and add it to the `sudo` and `systemd-journal` groups](../../public/wiki/Linux#users-and-groups)
 1. Re-login as `andrei`.
 1. Restrict user access to specific users or groups.
 1. Install or update SSH agent:
