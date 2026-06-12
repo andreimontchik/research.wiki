@@ -31,3 +31,8 @@
    ```
 1. Create `requirements.txt` and add required libraries to it.
 1. Install the required libraries: `pip install -r requirements.txt`
+
+## Install Nimpy
+1. Activate venv
+1. `sudo apt update; sudo apt install nim`
+1. `nimble install nimpy`
