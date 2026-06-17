@@ -2,4 +2,3 @@
 * [Provisioning](Provisioning)
 * [DeFI](defi)
 * [Solana](solana)
-* [References](../../public/wiki/Home)
