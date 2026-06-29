@@ -55,6 +55,11 @@
 * Generate SSH key for the new user on the client machine: `ssh-keygen -t ed25519 -C "your_email@example.com"`
 * Configure SSH key based authentication: run `ssh-copy-id username@host` on the client machine.
 
+# SSHFS
+* Install: `sudo apt update; sudo apt install sshfs`
+* Create local mount directory: `sudo mkdir ~/<LOCAL_DIRECTORY>`
+* Mount: `sshfs <REMOTE_HOST>.local:<REMOTE_DIRECTORY> ~/<LOCAL_LOCAL_DIRECTORY>`
+
 # Archiving
 * Archive files: `tar -czvf archive.tar.gz file1 file2`
 * Archive directory: `tar -czvf archive-name.tar.gz directory/*`
